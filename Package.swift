@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VoqalSDKBinary",
-            url: "https://voqal-sdk-releases-eu.s3.eu-west-1.amazonaws.com/VoqalSDK-2.3.6.zip",
-            checksum: "289ca4c6c20efe09cbe5f614942a479a368de45ea224bf101d75035a80c8d601"
+            url: "https://voqal-sdk-releases-eu.s3.eu-west-1.amazonaws.com/VoqalSDK-2.3.7.zip",
+            checksum: "c14608fcb49ce936d06e1f46b6b5cd15a5d49ae2f3d2960194b805fe14c80c4c"
         ),
         .target(
             name: "VoqalSentry",
